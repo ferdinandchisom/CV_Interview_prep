@@ -984,6 +984,13 @@ gap: 7px;
 
 @media (max-width: 768px) {
 
+  .body {
+  
+  background-attachment:scroll ;
+  
+}
+
+
   /* ---- NAVBAR ---- */
   #General_header {
     display: flex;
