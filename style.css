@@ -984,7 +984,7 @@ gap: 7px;
 
 @media (max-width: 768px) {
 
-  .body {
+  body {
   
   background-attachment:scroll ;
   
@@ -1237,7 +1237,13 @@ gap: 7px;
 
 @media (min-width: 769px) and (max-width: 1024px) {
 
+  body {
+  
+  background-attachment:scroll ;
+  
+}
   /* NAVBAR */
+
   #General_header {
     padding: 12px 24px;
   }
